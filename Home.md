@@ -1,9 +1,5 @@
 # Opis projektu
 
-## Lider projektu
-
-Sieć Obywatelska Watchdog Polska (Karol Breguła i Przemek Urbański. Obaj programują w Django i Python). Zapraszamy wszystkich chętnych do włączenia się w projekt.
-
 ## Opis skrócony
 
 Potrzebujemy mechanizmu do automatycznego wysyłania wniosków o informację do dużej liczby podmiotów, automatycznego przyjmowania odpowiedzi, udostępnienia otrzymanych odpowiedzi do analizy pod wybranym kątem przez masowo angażowanych do tego zadania obywateli oraz upubliczniania zweryfikowanych odpowiedzi i zestawień uzyskanych danych.
