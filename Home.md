@@ -13,6 +13,29 @@ Potrzebujemy mechanizmu do automatycznego wysyłania wniosków o informację do 
 
 Aplikacja uniwersalna, do przystosowania dla różnych akcji przez różne organizacje.
 
+## Zasada działania
+
+![Diagram sekwencyjny](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=RmVkZXItPlVyesSFZCBnbWlueTogd25pb3NlayBvIGluZm9ybWFjamUgcHVibGljem7EhSDigJMgZS1tYWlsCgAtDC0-AEkFOiBvZHBvd2llZMW6AB8MT2J5d2F0ZWwgMQAgCXphcHl0YW5pZSBvIHN0YW4gc3ByYXd5AFwFc3Ryb25hIFdXV1cKAIEfBwA4CgBXDXVyesSZZHUgaSBhbmtpZXRhAGEKMgAqQTIAOTJ3eXBlxYJuaW9uYQCBCQkAgmEHAIIaB3BvcsOzd24AgXUFAIEuBgCBPQgKCm9wdCAKICAgIACDFAdaZXNww7PFgjogcG93aWFkb21pZW5pZSB6ZXNwb8WCdSBvIHJvemJpZcW8bm_Fm2NpYWNoADsFADEIADcMb2NlAIEMCSBpAIMgCXppAHcJACwOAIFJCWJyYQCBQwtlbmQKAIMNCACBFgphcmt1c3oga2Fsa3VsYWN5am55IHogZGFueW1pCg&s=default)
+
+```
+Feder->Urząd gminy: wniosek o informacje publiczną – e-mail
+Urząd gminy->Feder: odpowiedź – e-mail
+Obywatel 1->Feder: zapytanie o stan sprawy – strona WWWW
+Feder->Obywatel 1: odpowiedź urzędu i ankieta
+Obywatel 2->Feder: zapytanie o stan sprawy – strona WWWW
+Feder->Obywatel 2: odpowiedź urzędu i ankieta
+Obywatel 2->Feder: wypełniona ankieta
+Feder->Feder: porównanie ankiet urzędu
+
+opt 
+    Feder->Zespół: powiadomienie zespołu o rozbieżnościach
+    Zespół->Zespół: ocena ankiet i odpowiedzi urzędu
+    Zespół->Feder: wybrana ankieta
+end
+
+Feder->Zespół: arkusz kalkulacyjny z danymi
+```
+
 ## Opis szczegółowy aplikacji
 
 1.  Baza instytucji z adresami i różnymi ważnymi danymi dodatkowymi – województwo, powiat, kod GUS – TERYT, typ gminy.
